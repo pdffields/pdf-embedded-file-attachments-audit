@@ -20,7 +20,7 @@ npm test
 
 ## Browser-Local PDF Inspection & Security Tools
 
-Inspect PDF structure, strip dangerous scripts, or clean hidden metadata locally in browser RAM with zero server upload using [PDFFields PDF Validator](https://www.pdffields.com/pdf-validator) and [PDFFields Remove JavaScript from PDF](https://www.pdffields.com/remove-javascript-from-pdf).
+Inspect PDF structure, strip dangerous scripts, or clean hidden metadata locally in browser RAM with zero server upload using [PDFFields PDF Metadata Editor](https://www.pdffields.com/pdf-metadata-editor) and [PDFFields Remove JavaScript from PDF](https://www.pdffields.com/remove-javascript-from-pdf).
 
 ## License
 

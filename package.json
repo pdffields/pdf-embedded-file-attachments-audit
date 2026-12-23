@@ -20,7 +20,7 @@
   ],
   "author": "PDFFields <ezra@pdffields.com>",
   "license": "MIT",
-  "homepage": "https://www.pdffields.com/pdf-validator",
+  "homepage": "https://www.pdffields.com/pdf-metadata-editor",
   "engines": {
     "node": ">=18"
   }

@@ -1,0 +1,27 @@
+{
+  "name": "pdf-embedded-file-attachments-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit ISO 32000-1 PDF embedded file attachments (/Names /EmbeddedFiles, /Subtype /FileAttachment, /Filespec, /EF streams) and flag risky executable payloads.",
+  "type": "module",
+  "bin": {
+    "pdf-embedded-file-attachments-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/audit.test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "attachments",
+    "embedded-files",
+    "pdf-security",
+    "iso-32000",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/pdf-validator",
+  "engines": {
+    "node": ">=18"
+  }
+}
